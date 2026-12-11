@@ -12,4 +12,5 @@ coverage/
 dist/
 .vercel/
 .edge-cdp/
+.edge-pages-*/
 .edge-headless/
