@@ -1,0 +1,114 @@
+[
+  {
+    "id": "heytea",
+    "name": "喜茶",
+    "displayOrder": 10,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "mixue",
+    "name": "蜜雪冰城",
+    "displayOrder": 20,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "chagee",
+    "name": "霸王茶姬",
+    "displayOrder": 30,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "chabaidao",
+    "name": "茶百道",
+    "displayOrder": 40,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "goodme",
+    "name": "古茗",
+    "displayOrder": 50,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "auntea",
+    "name": "沪上阿姨",
+    "displayOrder": 60,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "naixue",
+    "name": "奈雪的茶",
+    "displayOrder": 70,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "yidiandian",
+    "name": "一点点",
+    "displayOrder": 80,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "coco",
+    "name": "CoCo都可",
+    "displayOrder": 90,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "shuyi",
+    "name": "书亦烧仙草",
+    "displayOrder": 100,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "chayan",
+    "name": "茶颜悦色",
+    "displayOrder": 110,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "lelecha",
+    "name": "乐乐茶",
+    "displayOrder": 120,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "yihetang",
+    "name": "益禾堂",
+    "displayOrder": 130,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "tianlala",
+    "name": "甜啦啦",
+    "displayOrder": 140,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "happy-lemon",
+    "name": "快乐柠檬",
+    "displayOrder": 150,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  },
+  {
+    "id": "seven-sweet",
+    "name": "七分甜",
+    "displayOrder": 160,
+    "available": true,
+    "source": "人工整理的演示奶茶品牌"
+  }
+]

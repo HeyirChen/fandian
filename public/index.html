@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="放学小食堂：帮你决定今天这一顿。" />
+  <title>放学小食堂｜今天吃哪口</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <header class="shop-top">
+      <div class="sign">
+        <h1>放学小食堂</h1>
+        <p>今天吃哪口</p>
+      </div>
+      <div class="status-stamp">
+        <span class="live-dot"></span>
+        <span id="llm-status">饭点今天在线</span>
+        <a class="mobile-entry" href="/mobile" target="_blank" rel="noopener">手机扫码 ↗</a>
+      </div>
+    </header>
+
+    <div class="shop-body">
+      <div class="scene-layout">
+        <section class="counter-scene">
+          <div class="shelf" aria-hidden="true">
+            <span class="jar j1"></span>
+            <span class="bread"></span>
+            <span class="jar j3"></span>
+          </div>
+
+          <div class="mascot-wrap">
+            <div class="speech">
+              <b>饿了吧？</b>
+              今天想吃什么，写在点单纸上。
+            </div>
+            <div class="onigiri" aria-hidden="true">
+              <div class="onigiri-body"></div>
+              <div class="nori"></div>
+              <div class="face">•ᴗ•</div>
+              <div class="cheek left"></div>
+              <div class="cheek right"></div>
+            </div>
+          </div>
+
+          <article class="order-paper">
+            <span class="paper-tab">今日点单</span>
+            <label class="sr-only" for="request-input">今天想吃什么</label>
+            <textarea
+              id="request-input"
+              class="order-line"
+              rows="3"
+              placeholder="比如：一个人，20块，别辣…"
+            ></textarea>
+
+            <div class="quick-row" aria-label="快捷输入">
+              <button class="ticket" data-prompt="今天很烦，想吃点热乎、能吃饱的。">想热乎</button>
+              <button class="ticket" data-prompt="一个人，随便吃点，不要香菜。">一个人</button>
+              <button class="ticket" data-prompt="随便">随便</button>
+            </div>
+
+            <details class="filter-drawer">
+              <summary>
+                <span>加一点条件</span>
+                <small>不选也行</small>
+              </summary>
+              <div class="filter-grid" id="filter-grid">
+                <div class="filter-row">
+                  <span>几个人</span>
+                  <button class="ticket filter-chip" data-filter-group="servingMode" data-filter-value="一个人">一个人</button>
+                  <button class="ticket filter-chip" data-filter-group="servingMode" data-filter-value="两个人">两个人</button>
+                  <button class="ticket filter-chip" data-filter-group="servingMode" data-filter-value="多人">多人</button>
+                  <button class="ticket filter-chip" data-filter-group="servingMode" data-filter-value="">不限</button>
+                </div>
+                <div class="filter-row">
+                  <span>吃什么</span>
+                  <button class="ticket filter-chip" data-filter-group="form" data-filter-value="米饭">米饭</button>
+                  <button class="ticket filter-chip" data-filter-group="form" data-filter-value="面/粉">面/粉</button>
+                  <button class="ticket filter-chip" data-filter-group="form" data-filter-value="锅物">锅物</button>
+                  <button class="ticket filter-chip" data-filter-group="form" data-filter-value="烤类">烤类</button>
+                  <button class="ticket filter-chip" data-filter-group="form" data-filter-value="轻食">轻食</button>
+                  <button class="ticket filter-chip" data-filter-group="form" data-filter-value="">不限</button>
+                </div>
+                <div class="filter-row">
+                  <span>菜系</span>
+                  <button class="ticket filter-chip" data-filter-group="cuisine" data-filter-value="中式">中式</button>
+                  <button class="ticket filter-chip" data-filter-group="cuisine" data-filter-value="外国料理">外国料理</button>
+                  <button class="ticket filter-chip" data-filter-group="cuisine" data-filter-value="">不限</button>
+                </div>
+                <div class="filter-row">
+                  <span>多久</span>
+                  <button class="ticket filter-chip" data-filter-group="maxWait" data-filter-value="10">10分钟</button>
+                  <button class="ticket filter-chip" data-filter-group="maxWait" data-filter-value="20">20分钟</button>
+                  <button class="ticket filter-chip" data-filter-group="maxWait" data-filter-value="30">30分钟</button>
+                  <button class="ticket filter-chip active" data-filter-group="maxWait" data-filter-value="unlimited">不限</button>
+                </div>
+                <div class="filter-row">
+                  <span>花多少</span>
+                  <button class="ticket filter-chip" data-filter-group="budget" data-filter-value="15">15元</button>
+                  <button class="ticket filter-chip" data-filter-group="budget" data-filter-value="25">25元</button>
+                  <button class="ticket filter-chip" data-filter-group="budget" data-filter-value="40">40元</button>
+                  <button class="ticket filter-chip active" data-filter-group="budget" data-filter-value="unlimited">不限</button>
+                </div>
+              </div>
+            </details>
+          </article>
+        </section>
+
+        <aside class="right-stage">
+          <article id="empty-tray" class="empty-tray">
+            <p class="ticket-kicker">今日饭票</p>
+            <h2>还没落章</h2>
+            <div class="empty-plate" aria-hidden="true">
+              <span>•ᴗ•</span>
+            </div>
+            <p>写下想吃的，我去后厨翻翻。</p>
+          </article>
+
+          <section id="result-area" class="result-area" hidden aria-live="polite"></section>
+
+          <article class="tea-nook">
+            <div class="tea-heading">
+              <div>
+                <p class="ticket-kicker">饭后喝一口</p>
+                <h2>今天喝哪家？</h2>
+              </div>
+              <span id="tea-week-count" class="tea-counter">本周 0 次</span>
+            </div>
+            <div class="tea-body">
+              <div class="tea-cup" aria-hidden="true">
+                <div class="tea-lid"></div>
+                <div class="tea-cup-body"></div>
+                <div class="tea-face">•ᴗ•</div>
+              </div>
+              <p class="tea-quiet-copy">今天转哪家，杯子停下再告诉你。</p>
+              <div id="tea-wheel" class="tea-wheel" aria-hidden="true" hidden>
+                <div class="tea-wheel-ring"></div>
+                <div class="tea-wheel-center">
+                  <span>今天喝</span>
+                  <strong id="tea-rolling-name">先选品牌</strong>
+                </div>
+              </div>
+            </div>
+            <div id="tea-options" class="tea-options" aria-label="可选奶茶品牌" hidden></div>
+            <div class="tea-actions">
+              <button id="tea-button" class="tea-spin">转一下杯子</button>
+            </div>
+            <div id="tea-result" class="tea-result" hidden></div>
+          </article>
+        </aside>
+      </div>
+
+      <footer class="action-dock">
+        <div class="dock-note">
+          <span>今天这顿</span>
+          <label class="period-select">
+            <select id="meal-period">
+              <option value="lunch">午饭</option>
+              <option value="dinner">晚饭</option>
+            </select>
+          </label>
+        </div>
+        <button id="decide-button" class="primary-button">
+          <span>帮我定一份</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </footer>
+
+      <details class="drawer">
+        <summary>
+          <span>打开小店抽屉</span>
+          <small>我的口味 · 最近记录 · 我的菜单</small>
+        </summary>
+        <div class="drawer-grid">
+          <article class="drawer-card">
+            <p class="ticket-kicker">我的口味</p>
+            <h2>这些可以记住</h2>
+            <form id="memory-form">
+              <label>
+                不吃什么
+                <input id="avoid-input" name="avoidIngredients" placeholder="香菜，花生，牛奶" />
+              </label>
+              <label>
+                默认辣度
+                <select id="spicy-input" name="spicyLimit">
+                  <option value="0">不吃辣</option>
+                  <option value="1">可微辣</option>
+                  <option value="2">能吃辣</option>
+                </select>
+              </label>
+              <button type="submit" class="drawer-button">记住了</button>
+            </form>
+            <button id="demo-memory-button" class="text-button">载入一组示例记录</button>
+          </article>
+
+          <article class="drawer-card">
+            <p class="ticket-kicker">最近记录</p>
+            <h2>吃过和换过的</h2>
+            <div id="history-list" class="history-list">
+              <p class="empty-state">还没有记录。吃一顿、换一顿，我会慢慢记住。</p>
+            </div>
+          </article>
+
+          <details class="drawer-card archive-card">
+            <summary>
+              <span>我的菜单</span>
+              <small id="dish-count-label">加载中</small>
+            </summary>
+            <div class="archive-body">
+              <div id="menu-list" class="history-list"></div>
+              <form id="dish-form" class="compact-form">
+                <div class="form-grid">
+                  <label>菜名<input name="name" required maxlength="30" placeholder="青椒肉丝饭" /></label>
+                  <label>价格<input name="price" type="number" min="1" max="200" required /></label>
+                  <label>等待分钟<input name="waitMinutes" type="number" min="1" max="90" required /></label>
+                  <label>
+                    辣度
+                    <select name="spicyLevel">
+                      <option value="0">不辣</option>
+                      <option value="1">微辣</option>
+                      <option value="2">重辣</option>
+                    </select>
+                  </label>
+                  <label>
+                    类型
+                    <select name="category">
+                      <option value="rice">饭</option>
+                      <option value="noodle">面/粉</option>
+                      <option value="snack">小吃</option>
+                      <option value="light">轻食</option>
+                    </select>
+                  </label>
+                  <label>热量<input name="caloriesEstimate" type="number" min="0" placeholder="可不填" /></label>
+                </div>
+                <label>配料<input name="ingredientsText" required placeholder="米饭，猪肉，青椒" /></label>
+                <label>标签<input name="tagsText" required placeholder="热乎，下饭，米饭" /></label>
+                <button type="submit" class="drawer-button">放进菜单</button>
+              </form>
+            </div>
+          </details>
+        </div>
+      </details>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" aria-live="assertive"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

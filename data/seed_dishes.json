@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "rice-mushroom-chicken",
+    "brand": "",
+    "name": "香菇滑鸡饭",
+    "category": "rice",
+    "price": 16,
+    "waitMinutes": 8,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "鸡肉",
+      "香菇",
+      "酱油",
+      "葱"
+    ],
+    "tags": [
+      "热乎",
+      "饱腹",
+      "高蛋白",
+      "米饭"
+    ],
+    "description": "有肉有饭，适合想吃一顿正餐的时候。",
+    "caloriesEstimate": 650,
+    "sugarEstimate": 8,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-tomato-egg",
+    "brand": "",
+    "name": "番茄炒蛋盖饭",
+    "category": "rice",
+    "price": 12,
+    "waitMinutes": 5,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "鸡蛋",
+      "番茄",
+      "葱"
+    ],
+    "tags": [
+      "热乎",
+      "清淡",
+      "省钱",
+      "米饭"
+    ],
+    "description": "口味稳妥、出餐快，预算紧时不容易出错。",
+    "caloriesEstimate": 560,
+    "sugarEstimate": 10,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-beef-potato",
+    "brand": "",
+    "name": "土豆牛腩饭",
+    "category": "rice",
+    "price": 20,
+    "waitMinutes": 12,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "牛肉",
+      "土豆",
+      "洋葱",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "饱腹",
+      "高蛋白",
+      "米饭"
+    ],
+    "description": "分量扎实，适合下午还有课或晚上很饿。",
+    "caloriesEstimate": 760,
+    "sugarEstimate": 12,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-yuxiang-pork",
+    "brand": "",
+    "name": "鱼香肉丝饭",
+    "category": "rice",
+    "price": 15,
+    "waitMinutes": 9,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "猪肉",
+      "木耳",
+      "竹笋",
+      "蒜",
+      "辣椒",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "下饭",
+      "微辣",
+      "米饭"
+    ],
+    "description": "带一点辣和酸甜味，适合觉得清淡饭没意思时。",
+    "caloriesEstimate": 680,
+    "sugarEstimate": 14,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-spicy-pot",
+    "brand": "",
+    "name": "麻辣香锅",
+    "category": "rice",
+    "price": 22,
+    "waitMinutes": 18,
+    "spicyLevel": 2,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "辣椒",
+      "花椒",
+      "蔬菜",
+      "猪肉",
+      "豆腐"
+    ],
+    "tags": [
+      "重口",
+      "下饭",
+      "热乎",
+      "饱腹"
+    ],
+    "description": "味道很足，但出餐慢，预算也偏高。",
+    "caloriesEstimate": 850,
+    "sugarEstimate": 14,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-chicken-leg",
+    "brand": "",
+    "name": "香煎鸡腿饭",
+    "category": "rice",
+    "price": 15,
+    "waitMinutes": 8,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "鸡肉",
+      "蒜",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "高蛋白",
+      "米饭",
+      "下饭"
+    ],
+    "description": "有鸡腿和米饭，口味不刺激，排队时间适中。",
+    "caloriesEstimate": 690,
+    "sugarEstimate": 7,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-tofu-greens",
+    "brand": "",
+    "name": "青菜豆腐盖饭",
+    "category": "rice",
+    "price": 11,
+    "waitMinutes": 7,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "豆腐",
+      "青菜",
+      "酱油",
+      "蒜"
+    ],
+    "tags": [
+      "热乎",
+      "清淡",
+      "省钱",
+      "米饭"
+    ],
+    "description": "清爽、便宜，适合前一晚吃得太油的时候。",
+    "caloriesEstimate": 480,
+    "sugarEstimate": 7,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-curry-chicken",
+    "brand": "",
+    "name": "咖喱鸡排饭",
+    "category": "rice",
+    "price": 18,
+    "waitMinutes": 10,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "鸡肉",
+      "咖喱",
+      "土豆",
+      "胡萝卜"
+    ],
+    "tags": [
+      "热乎",
+      "饱腹",
+      "高蛋白",
+      "米饭"
+    ],
+    "description": "咖喱味明显、饱腹感强，不算特别辣。",
+    "caloriesEstimate": 780,
+    "sugarEstimate": 12,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "noodle-beef-lanzhou",
+    "brand": "",
+    "name": "兰州牛肉面",
+    "category": "noodle",
+    "price": 14,
+    "waitMinutes": 7,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "牛肉",
+      "葱",
+      "萝卜",
+      "香菜"
+    ],
+    "tags": [
+      "热乎",
+      "面食",
+      "汤面",
+      "高蛋白"
+    ],
+    "description": "有热汤和牛肉，适合天气凉或想吃面的时候。",
+    "caloriesEstimate": 620,
+    "sugarEstimate": 6,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "noodle-tomato-egg",
+    "brand": "",
+    "name": "番茄鸡蛋面",
+    "category": "noodle",
+    "price": 12,
+    "waitMinutes": 6,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "番茄",
+      "鸡蛋",
+      "葱"
+    ],
+    "tags": [
+      "热乎",
+      "清淡",
+      "省钱",
+      "面食",
+      "汤面"
+    ],
+    "description": "热乎、温和、出餐快，是很稳的保底选择。",
+    "caloriesEstimate": 590,
+    "sugarEstimate": 9,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "noodle-hot-sour-potato",
+    "brand": "",
+    "name": "酸辣土豆粉",
+    "category": "noodle",
+    "price": 14,
+    "waitMinutes": 10,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "土豆粉",
+      "辣椒",
+      "醋",
+      "花生",
+      "香菜"
+    ],
+    "tags": [
+      "热乎",
+      "酸辣",
+      "面食",
+      "重口"
+    ],
+    "description": "酸辣开胃，但配料对忌口要求更高。",
+    "caloriesEstimate": 610,
+    "sugarEstimate": 10,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "noodle-chongqing",
+    "brand": "",
+    "name": "重庆小面",
+    "category": "noodle",
+    "price": 12,
+    "waitMinutes": 8,
+    "spicyLevel": 2,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "辣椒",
+      "花椒",
+      "花生",
+      "葱"
+    ],
+    "tags": [
+      "热乎",
+      "重口",
+      "面食",
+      "微辣"
+    ],
+    "description": "麻辣直接、价格友好，但怕辣的人不适合。",
+    "caloriesEstimate": 570,
+    "sugarEstimate": 6,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "noodle-chicken-cold",
+    "brand": "",
+    "name": "鸡丝凉面",
+    "category": "noodle",
+    "price": 13,
+    "waitMinutes": 6,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "面食",
+      "鸡肉",
+      "黄瓜",
+      "芝麻",
+      "辣椒"
+    ],
+    "tags": [
+      "清爽",
+      "面食",
+      "高蛋白",
+      "微辣"
+    ],
+    "description": "适合天气热、想吃得清爽一点的时候。",
+    "caloriesEstimate": 520,
+    "sugarEstimate": 9,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "snack-wonton",
+    "brand": "",
+    "name": "清汤馄饨",
+    "category": "snack",
+    "price": 10,
+    "waitMinutes": 5,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "猪肉",
+      "葱",
+      "姜"
+    ],
+    "tags": [
+      "热乎",
+      "清淡",
+      "省钱",
+      "汤面"
+    ],
+    "description": "分量不大但热乎，适合不太饿的一餐。",
+    "caloriesEstimate": 430,
+    "sugarEstimate": 4,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "snack-chicken-salad",
+    "brand": "",
+    "name": "玉米鸡胸沙拉",
+    "category": "light",
+    "price": 18,
+    "waitMinutes": 5,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "玉米",
+      "鸡肉",
+      "生菜",
+      "番茄",
+      "酸奶"
+    ],
+    "tags": [
+      "清爽",
+      "高蛋白",
+      "轻食"
+    ],
+    "description": "口味清爽、等待短，适合不想吃重油时。",
+    "caloriesEstimate": 390,
+    "sugarEstimate": 12,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "snack-egg-pancake",
+    "brand": "",
+    "name": "鸡蛋灌饼",
+    "category": "snack",
+    "price": 8,
+    "waitMinutes": 4,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "鸡蛋",
+      "葱",
+      "生菜",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "省钱",
+      "快手",
+      "面食"
+    ],
+    "description": "便宜且出餐快，适合上课前临时解决。",
+    "caloriesEstimate": 450,
+    "sugarEstimate": 5,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "snack-fish-sauerkraut",
+    "brand": "",
+    "name": "酸菜鱼",
+    "category": "rice",
+    "price": 24,
+    "waitMinutes": 16,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "鱼",
+      "酸菜",
+      "辣椒",
+      "花椒"
+    ],
+    "tags": [
+      "热乎",
+      "高蛋白",
+      "重口",
+      "下饭"
+    ],
+    "description": "适合想吃得丰盛一点，但预算和等待都偏高。",
+    "caloriesEstimate": 720,
+    "sugarEstimate": 9,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true,
+    "canteen": "",
+    "window": "",
+    "location": ""
+  },
+  {
+    "id": "rice-pepper-pork",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "青椒肉丝饭",
+    "category": "rice",
+    "price": 14,
+    "waitMinutes": 9,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "猪肉",
+      "青椒",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "下饭",
+      "米饭",
+      "微辣"
+    ],
+    "description": "演示菜品，适合想吃家常下饭菜时。",
+    "caloriesEstimate": 640,
+    "sugarEstimate": 9,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "rice-braised-chicken",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "红烧鸡块饭",
+    "category": "rice",
+    "price": 16,
+    "waitMinutes": 10,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "米饭",
+      "鸡肉",
+      "土豆",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "饱腹",
+      "米饭",
+      "高蛋白"
+    ],
+    "description": "午间演示菜品，口味偏家常。",
+    "caloriesEstimate": 710,
+    "sugarEstimate": 10,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "rice-pork-mustard",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "梅菜扣肉饭",
+    "category": "rice",
+    "price": 19,
+    "waitMinutes": 12,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "猪肉",
+      "梅菜",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "重口",
+      "米饭",
+      "饱腹"
+    ],
+    "description": "晚餐演示菜品，偏油偏咸。",
+    "caloriesEstimate": 820,
+    "sugarEstimate": 11,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "rice-tomato-beef",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "番茄牛腩饭",
+    "category": "rice",
+    "price": 20,
+    "waitMinutes": 13,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "米饭",
+      "牛肉",
+      "番茄",
+      "洋葱"
+    ],
+    "tags": [
+      "热乎",
+      "高蛋白",
+      "米饭",
+      "饱腹"
+    ],
+    "description": "午间演示菜品，番茄味明显。",
+    "caloriesEstimate": 760,
+    "sugarEstimate": 12,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "rice-black-pepper-chicken",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "黑椒鸡排饭",
+    "category": "rice",
+    "price": 18,
+    "waitMinutes": 11,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "鸡肉",
+      "黑椒",
+      "洋葱"
+    ],
+    "tags": [
+      "热乎",
+      "高蛋白",
+      "米饭",
+      "微辣"
+    ],
+    "description": "晚餐演示菜品，黑椒味较明显。",
+    "caloriesEstimate": 740,
+    "sugarEstimate": 9,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "rice-pork-ribs",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "土豆排骨饭",
+    "category": "rice",
+    "price": 20,
+    "waitMinutes": 14,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "米饭",
+      "猪肉",
+      "土豆",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "饱腹",
+      "米饭",
+      "高蛋白"
+    ],
+    "description": "午间演示菜品，分量偏足。",
+    "caloriesEstimate": 790,
+    "sugarEstimate": 10,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "rice-braised-pork",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "台式卤肉饭",
+    "category": "rice",
+    "price": 15,
+    "waitMinutes": 8,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "猪肉",
+      "鸡蛋",
+      "酱油"
+    ],
+    "tags": [
+      "热乎",
+      "下饭",
+      "米饭",
+      "饱腹"
+    ],
+    "description": "晚餐演示菜品，口味偏甜咸。",
+    "caloriesEstimate": 700,
+    "sugarEstimate": 13,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "snack-spicy-mix",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "麻辣拌",
+    "category": "snack",
+    "price": 17,
+    "waitMinutes": 15,
+    "spicyLevel": 2,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "蔬菜",
+      "豆腐",
+      "猪肉",
+      "辣椒",
+      "花椒"
+    ],
+    "tags": [
+      "重口",
+      "热乎",
+      "饱腹"
+    ],
+    "description": "晚餐演示菜品，辣度较高。",
+    "caloriesEstimate": 680,
+    "sugarEstimate": 12,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "noodle-beef-mixed",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "牛肉拌面",
+    "category": "noodle",
+    "price": 16,
+    "waitMinutes": 9,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "面食",
+      "牛肉",
+      "黄瓜",
+      "辣椒",
+      "酱油"
+    ],
+    "tags": [
+      "面食",
+      "高蛋白",
+      "微辣",
+      "饱腹"
+    ],
+    "description": "午间演示面食，拌面口味偏浓。",
+    "caloriesEstimate": 650,
+    "sugarEstimate": 8,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "noodle-dandan",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "担担面",
+    "category": "noodle",
+    "price": 13,
+    "waitMinutes": 8,
+    "spicyLevel": 2,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "花生",
+      "辣椒",
+      "花椒"
+    ],
+    "tags": [
+      "面食",
+      "重口",
+      "热乎",
+      "微辣"
+    ],
+    "description": "晚餐演示面食，麻辣味明显。",
+    "caloriesEstimate": 610,
+    "sugarEstimate": 7,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "noodle-pork-pickled",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "雪菜肉丝面",
+    "category": "noodle",
+    "price": 13,
+    "waitMinutes": 7,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "面食",
+      "猪肉",
+      "雪菜",
+      "葱"
+    ],
+    "tags": [
+      "面食",
+      "热乎",
+      "汤面"
+    ],
+    "description": "午间演示面食，咸鲜口味。",
+    "caloriesEstimate": 580,
+    "sugarEstimate": 6,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "noodle-scallion-oil",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "葱油拌面",
+    "category": "noodle",
+    "price": 11,
+    "waitMinutes": 6,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "葱",
+      "酱油"
+    ],
+    "tags": [
+      "面食",
+      "省钱",
+      "快手",
+      "热乎"
+    ],
+    "description": "晚餐演示面食，便宜且出餐快。",
+    "caloriesEstimate": 520,
+    "sugarEstimate": 5,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "snack-beef-vermicelli",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "牛肉粉丝汤",
+    "category": "snack",
+    "price": 14,
+    "waitMinutes": 8,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "粉丝",
+      "牛肉",
+      "香菜",
+      "葱"
+    ],
+    "tags": [
+      "热乎",
+      "汤面",
+      "高蛋白",
+      "清淡"
+    ],
+    "description": "午间演示汤品，分量适中。",
+    "caloriesEstimate": 460,
+    "sugarEstimate": 5,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "snack-pumpkin-porridge",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "南瓜粥套餐",
+    "category": "light",
+    "price": 9,
+    "waitMinutes": 5,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "南瓜",
+      "大米",
+      "鸡蛋"
+    ],
+    "tags": [
+      "清淡",
+      "热乎",
+      "省钱",
+      "轻食"
+    ],
+    "description": "午间演示轻食套餐，口味温和。",
+    "caloriesEstimate": 380,
+    "sugarEstimate": 14,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "snack-pork-congee",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "皮蛋瘦肉粥",
+    "category": "light",
+    "price": 10,
+    "waitMinutes": 6,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "大米",
+      "猪肉",
+      "鸡蛋",
+      "葱"
+    ],
+    "tags": [
+      "清淡",
+      "热乎",
+      "轻食",
+      "饱腹"
+    ],
+    "description": "晚餐演示粥品，适合不想吃重油时。",
+    "caloriesEstimate": 410,
+    "sugarEstimate": 8,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "snack-corn-dumpling",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "玉米猪肉饺子",
+    "category": "snack",
+    "price": 13,
+    "waitMinutes": 9,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "面食",
+      "玉米",
+      "猪肉",
+      "葱"
+    ],
+    "tags": [
+      "热乎",
+      "饱腹",
+      "面食"
+    ],
+    "description": "午间演示饺子，适合想吃扎实一点。",
+    "caloriesEstimate": 620,
+    "sugarEstimate": 7,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "snack-spicy-burger",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "香辣鸡腿堡",
+    "category": "snack",
+    "price": 16,
+    "waitMinutes": 10,
+    "spicyLevel": 2,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "面食",
+      "鸡肉",
+      "辣椒",
+      "生菜"
+    ],
+    "tags": [
+      "重口",
+      "高蛋白",
+      "快手"
+    ],
+    "description": "晚餐演示快餐，辣度较高。",
+    "caloriesEstimate": 690,
+    "sugarEstimate": 11,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "snack-pork-momo",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "肉夹馍",
+    "category": "snack",
+    "price": 12,
+    "waitMinutes": 7,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "lunch"
+    ],
+    "ingredients": [
+      "面食",
+      "猪肉",
+      "辣椒",
+      "香菜"
+    ],
+    "tags": [
+      "面食",
+      "快手",
+      "饱腹",
+      "微辣"
+    ],
+    "description": "午间演示小吃，出餐较快。",
+    "caloriesEstimate": 560,
+    "sugarEstimate": 6,
+    "source": "演示种子菜单（非真实食堂数据）",
+    "available": true
+  },
+  {
+    "id": "category-bbq-platter",
+    "categoryId": "bbq",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "烧烤分享拼盘",
+    "category": "snack",
+    "price": 30,
+    "waitMinutes": 20,
+    "spicyLevel": 1,
+    "mealPeriods": [
+      "dinner"
+    ],
+    "ingredients": [
+      "肉类",
+      "蔬菜",
+      "辣椒"
+    ],
+    "tags": [
+      "重口",
+      "社交",
+      "饱腹"
+    ],
+    "description": "通用演示品类，适合多人分享。",
+    "caloriesEstimate": null,
+    "sugarEstimate": null,
+    "source": "通用品类演示数据",
+    "available": true
+  },
+  {
+    "id": "category-home-style",
+    "categoryId": "rice-noodle-home",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "家常炒菜配饭",
+    "category": "rice",
+    "price": 18,
+    "waitMinutes": 12,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "米饭",
+      "蔬菜",
+      "肉类"
+    ],
+    "tags": [
+      "热乎",
+      "舒适",
+      "饱腹",
+      "米饭"
+    ],
+    "description": "通用演示品类，适合想吃熟悉家常口味时。",
+    "caloriesEstimate": null,
+    "sugarEstimate": null,
+    "source": "通用品类演示数据",
+    "available": true
+  },
+  {
+    "id": "category-healthy-bowl",
+    "categoryId": "healthy-bowl",
+    "brand": "",
+    "canteen": "",
+    "window": "",
+    "location": "",
+    "name": "鸡肉谷物碗",
+    "category": "light",
+    "price": 24,
+    "waitMinutes": 10,
+    "spicyLevel": 0,
+    "mealPeriods": [
+      "lunch",
+      "dinner"
+    ],
+    "ingredients": [
+      "鸡肉",
+      "谷物",
+      "蔬菜"
+    ],
+    "tags": [
+      "清爽",
+      "高蛋白",
+      "饱腹",
+      "轻食"
+    ],
+    "description": "通用演示品类，适合想吃有蛋白质的主食碗。",
+    "caloriesEstimate": null,
+    "sugarEstimate": null,
+    "source": "通用品类演示数据",
+    "available": true
+  }
+]

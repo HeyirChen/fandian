@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>咬一口 · Style Guide</title>
+<style>
+:root{
+  --bg:#FFF6E9;
+  --paper:#FFFDF8;
+  --pink:#E8656E;
+  --apricot:#F2A65A;
+  --leaf:#A8C8A1;
+  --cocoa:#4A2E24;
+  --cocoa-10:rgba(74,46,36,.10);
+  --cocoa-16:rgba(74,46,36,.16);
+  --round:"Yuanti SC","Yuanti TC","幼圆","Microsoft YaHei","PingFang SC",sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:
+    radial-gradient(circle at 12% 18%, #FFE9C7 0 120px, transparent 121px),
+    radial-gradient(circle at 88% 8%, #FBE0E2 0 90px, transparent 91px),
+    radial-gradient(circle at 84% 78%, #E4EFE0 0 110px, transparent 111px),
+    var(--bg);
+  color:var(--cocoa);
+  font-family:var(--round);
+  padding:40px 20px 90px;
+  line-height:1.7;
+}
+.wrap{max-width:860px;margin:0 auto;display:grid;gap:34px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{
+  width:58px;height:58px;border-radius:46% 54% 50% 50%/55% 48% 52% 45%;
+  background:var(--apricot);
+  border:2.5px solid var(--cocoa);
+  display:grid;place-items:center;
+  font-size:22px;font-weight:700;
+  box-shadow:inset 0 -5px 0 rgba(0,0,0,.06), 0 5px 0 var(--cocoa-16);
+  position:relative;
+}
+.brand-mark::after{content:"";position:absolute;top:12px;left:16px;width:16px;height:8px;border-radius:50%;background:rgba(255,255,255,.5);transform:rotate(-24deg)}
+h1{margin:0;font-size:34px;letter-spacing:.04em}
+.sub{margin:2px 0 0;font-size:13px;opacity:.75}
+section h2{font-size:15px;letter-spacing:.25em;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+section h2::after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--cocoa) 0 8px,transparent 8px 14px);opacity:.25}
+.card{
+  background:var(--paper);
+  border:2.5px solid var(--cocoa);
+  border-radius:30px 34px 26px 32px;
+  padding:22px 24px;
+  box-shadow:inset 0 -8px 0 rgba(0,0,0,.03), 0 7px 0 var(--cocoa-10);
+}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px}
+.swatch{border:2.5px solid var(--cocoa);border-radius:22px 26px 20px 24px;padding:14px;min-height:108px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700}
+.swatch small{font-weight:400;opacity:.8}
+.swatch[data-c=bg]{background:var(--bg)}
+.swatch[data-c=paper]{background:var(--paper)}
+.swatch[data-c=pink]{background:var(--pink);color:#fff}
+.swatch[data-c=apricot]{background:var(--apricot)}
+.swatch[data-c=leaf]{background:var(--leaf)}
+.swatch[data-c=cocoa]{background:var(--cocoa);color:var(--bg)}
+.type-demo h3{font-size:28px;margin:0 0 6px;letter-spacing:.06em}
+.type-demo .hand{font-size:20px;font-weight:400;opacity:.9}
+.type-demo p{margin:0;font-size:14px}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{
+  font-family:var(--round);font-weight:700;font-size:15px;letter-spacing:.05em;
+  border:2.5px solid var(--cocoa);cursor:pointer;
+  padding:13px 26px;border-radius:999px 999px 999px 22px;
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.btn:active{transform:translateY(3px) scale(.97);box-shadow:none!important}
+.btn-primary{background:var(--pink);color:#fff;box-shadow:0 5px 0 var(--cocoa)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-soft{background:var(--paper);box-shadow:0 5px 0 var(--cocoa-16)}
+.btn-soft:hover{transform:translateY(-2px);background:#FFF3DE}
+.chip{
+  border:2px solid var(--cocoa);background:var(--paper);
+  padding:8px 16px;border-radius:999px;font-size:13px;font-weight:700;
+  cursor:pointer;transition:transform .12s ease;
+}
+.chip:hover{transform:rotate(-2deg) scale(1.05)}
+.chip.on{background:var(--apricot);transform:rotate(1deg)}
+.input{
+  width:100%;font-family:var(--round);font-size:15px;
+  background:var(--paper);border:2.5px solid var(--cocoa);
+  border-radius:26px 30px 24px 999px;
+  padding:15px 20px;outline:none;
+  box-shadow:inset 0 3px 0 rgba(0,0,0,.03);
+}
+.input:focus{box-shadow:inset 0 3px 0 rgba(0,0,0,.03), 0 0 0 4px var(--leaf)}
+.chat{display:grid;gap:14px}
+.bubble{
+  max-width:78%;padding:13px 18px;border:2.5px solid var(--cocoa);
+  font-size:14px;line-height:1.8;
+  animation:pop .28s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes pop{from{transform:scale(.9) rotate(-1deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.bubble.left{justify-self:start;background:var(--paper);border-radius:24px 26px 26px 10px}
+.bubble.right{justify-self:end;background:var(--apricot);border-radius:26px 24px 10px 26px}
+.avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--pink);border:2.5px solid var(--cocoa);
+  display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff;
+  animation:bob 2.4s ease-in-out infinite;
+}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-3px) rotate(2deg)}}
+.chat-row{display:flex;gap:10px;align-items:flex-start}
+.wheel-area{display:flex;flex-wrap:wrap;gap:26px;align-items:center}
+.cup{position:relative;width:150px;height:170px;margin-top:10px}
+.cup-body{
+  position:absolute;left:12px;right:12px;top:28px;bottom:8px;
+  background:var(--paper);border:3px solid var(--cocoa);
+  border-radius:18px 18px 46px 46px;overflow:hidden;
+  box-shadow:inset 0 -10px 0 rgba(0,0,0,.04), 0 7px 0 var(--cocoa-16);
+}
+.cup-fill{position:absolute;left:0;right:0;bottom:0;height:62%;background:var(--apricot);border-top:3px solid var(--cocoa);border-radius:14px 14px 0 0}
+.cup-lid{position:absolute;left:6px;right:6px;top:16px;height:22px;background:var(--pink);border:3px solid var(--cocoa);border-radius:16px}
+.cup-face{position:absolute;top:82px;left:0;right:0;text-align:center;font-size:20px;font-weight:700;letter-spacing:.1em}
+.steam{position:absolute;top:-16px;font-size:15px;opacity:.75;animation:steam 2.6s ease-in-out infinite}
+.steam.s2{left:14px;animation-delay:.6s}
+@keyframes steam{0%{transform:translateY(6px) scale(.9);opacity:0}40%{opacity:.8}100%{transform:translateY(-14px) scale(1.1);opacity:0}}
+.wheel-disc{
+  width:170px;height:170px;border-radius:50%;
+  border:3px solid var(--cocoa);
+  background:conic-gradient(var(--pink) 0 72deg,var(--apricot) 72deg 144deg,var(--leaf) 144deg 216deg,var(--pink) 216deg 288deg,var(--apricot) 288deg 360deg);
+  box-shadow:inset 0 0 0 12px var(--paper),inset 0 0 0 14.5px var(--cocoa), 0 7px 0 var(--cocoa-16);
+  display:grid;place-items:center;
+  transition:transform 3.2s cubic-bezier(.22,.9,.26,1);
+}
+.wheel-disc .hub{width:64px;height:64px;border-radius:50%;background:var(--paper);border:2.5px solid var(--cocoa);display:grid;place-items:center;font-size:11px;font-weight:700}
+.wheel-disc.spinning{animation:fastspin .6s linear infinite}
+@keyframes fastspin{to{transform:rotate(360deg)}}
+.note{font-size:12.5px;opacity:.8;border-left:4px solid var(--leaf);padding-left:12px;margin-top:16px}
+.foot{font-size:12px;text-align:center;opacity:.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand">
+    <div class="brand-mark">咬</div>
+    <div>
+      <h1>咬一口 · 设计系统</h1>
+      <p class="sub">B 方向：软圆、想捏、烤杏黄。/ 组件库 v0.1</p>
+    </div>
+  </header>
+  <section>
+    <h2>色板</h2>
+    <div class="swatches">
+      <div class="swatch" data-c="bg">奶油底<small>#FFF6E9</small></div>
+      <div class="swatch" data-c="paper">白纸<small>#FFFDF8</small></div>
+      <div class="swatch" data-c="pink">草莓粉<small>#E8656E</small></div>
+      <div class="swatch" data-c="apricot">烤杏黄<small>#F2A65A</small></div>
+      <div class="swatch" data-c="leaf">嫩叶绿<small>#A8C8A1</small></div>
+      <div class="swatch" data-c="cocoa">可可棕<small>#4A2E24</small></div>
+    </div>
+  </section>
+  <section>
+    <h2>字体</h2>
+    <div class="card type-demo">
+      <h3>今天吃点啥呀？</h3>
+      <p class="hand">标题：粗圆体，字距微松，有点歪也没关系</p>
+      <p style="margin-top:10px">正文：系统圆体，短句，具体，像朋友聊天。比如“就它了”“换一个嘛”“我记住你不吃香菜了”。不说“为您推荐”。</p>
+    </div>
+  </section>
+  <section>
+    <h2>按钮 & 标签</h2>
+    <div class="card">
+      <div class="btn-row">
+        <button class="btn btn-primary">就它了！</button>
+        <button class="btn btn-soft">换一个嘛</button>
+        <span class="chip on">热乎的</span>
+        <span class="chip">面食</span>
+        <span class="chip">别辣</span>
+      </div>
+      <p class="note">按下会“陷进去”一点（translateY + scale），悬停会微微翘起。</p>
+    </div>
+  </section>
+  <section>
+    <h2>输入框</h2>
+    <div class="card">
+      <input class="input" placeholder="跟我说说，今天想吃啥…" />
+    </div>
+  </section>
+  <section>
+    <h2>聊天气泡</h2>
+    <div class="card chat">
+      <div class="chat-row">
+        <div class="avatar">•ᴗ•</div>
+        <div class="bubble left">今天想吃热乎的还是清爽的？</div>
+      </div>
+      <div class="bubble right">随便，赶时间</div>
+      <div class="chat-row">
+        <div class="avatar">•ᴗ•</div>
+        <div class="bubble left">那试试鸡蛋灌饼，10 分钟搞定。<br/>就它了？</div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>奶茶转盘</h2>
+    <div class="card wheel-area">
+      <div class="cup">
+        <div class="steam" style="left:52px">♨</div>
+        <div class="steam s2" style="left:70px">♨</div>
+        <div class="cup-lid"></div>
+        <div class="cup-body"><div class="cup-fill"></div></div>
+        <div class="cup-face">•ᴗ•</div>
+      </div>
+      <div class="wheel-disc" id="disc"><div class="hub">转我</div></div>
+      <div style="display:grid;gap:12px">
+        <button class="btn btn-primary" onclick="const d=document.getElementById('disc');d.classList.add('spinning');setTimeout(()=>d.classList.remove('spinning'),2400)">来一杯</button>
+        <p class="note" style="max-width:220px;margin:0">转动时快速旋转，停下时长减速；杯盖粉色当指针。蒸汽持续冒。</p>
+      </div>
+    </div>
+  </section>
+  <p class="foot">咬一口 · 先定系统，再做页面。</p>
+</div>
+</body>
+</html>

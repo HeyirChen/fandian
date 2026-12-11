@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>放学小食堂 · 设计系统</title>
+<style>
+:root{
+  --cream:#fff3dd;
+  --paper:#fffdf5;
+  --tomato:#e95e4f;
+  --tomato-deep:#b93b33;
+  --rice:#fffaf0;
+  --nori:#435f45;
+  --wood:#9f6241;
+  --wood-dark:#6e432d;
+  --ink:#442f27;
+  --ink-soft:#7d6558;
+  --butter:#f4c45f;
+  --leaf:#a9c59a;
+  --border:2.5px solid var(--ink);
+  --round:"Yuanti SC","Yuanti TC","幼圆","Microsoft YaHei","PingFang SC",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{
+  font-family:var(--round);
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 9% 16%,#ffe7b8 0 110px,transparent 111px),
+    radial-gradient(circle at 94% 12%,#f8dddd 0 90px,transparent 91px),
+    #efe0c8;
+  padding:24px;
+}
+button,input{font:inherit}
+button{cursor:pointer}
+
+.page{
+  width:min(1180px,100%);
+  margin:0 auto;
+  overflow:hidden;
+  background:var(--cream);
+  border:3px solid var(--ink);
+  border-radius:38px 38px 50px 50px;
+  box-shadow:0 18px 0 rgba(68,47,39,.14),0 34px 70px rgba(68,47,39,.14);
+}
+
+/* 屋檐 */
+.shop-top{
+  position:relative;
+  height:148px;
+  background:
+    repeating-linear-gradient(90deg,var(--tomato) 0 82px,var(--paper) 82px 164px);
+  border-bottom:3px solid var(--ink);
+}
+.shop-top::after{
+  content:"";
+  position:absolute;left:0;right:0;bottom:-23px;height:26px;
+  background:radial-gradient(circle at 26px 0,var(--tomato) 0 25px,transparent 26px) 0 0/82px 26px repeat-x;
+  filter:drop-shadow(0 2px 0 var(--ink));
+}
+.shop-top::before{
+  content:"";
+  position:absolute;inset:0;
+  opacity:.18;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+}
+.sign{
+  position:absolute;left:50%;bottom:22px;transform:translateX(-50%) rotate(-1deg);
+  background:#f8e5be;
+  border:3px solid var(--ink);
+  border-radius:24px 24px 18px 18px;
+  box-shadow:inset 0 -7px 0 rgba(68,47,39,.08),0 7px 0 var(--ink);
+  padding:14px 32px 13px;
+  text-align:center;
+  min-width:320px;
+}
+.sign::before,.sign::after{
+  content:"";position:absolute;top:-26px;width:3px;height:26px;background:var(--ink);
+}
+.sign::before{left:58px}.sign::after{right:58px}
+.sign h1{margin:0;font-size:30px;letter-spacing:.16em}
+.sign p{margin:1px 0 0;font-size:11px;letter-spacing:.3em;color:var(--ink-soft)}
+
+/* 店内 */
+.shop-body{
+  position:relative;
+  padding:58px 58px 28px;
+  background:
+    linear-gradient(90deg,rgba(232,203,164,.22) 1px,transparent 1px) 0 0/42px 42px,
+    linear-gradient(rgba(232,203,164,.22) 1px,transparent 1px) 0 0/42px 42px,
+    var(--cream);
+}
+.hanging-lamp{
+  position:absolute;top:0;right:78px;width:76px;height:90px;
+}
+.hanging-lamp::before{content:"";position:absolute;left:36px;top:0;width:3px;height:45px;background:var(--ink)}
+.lamp-shade{
+  position:absolute;top:42px;left:7px;width:62px;height:34px;
+  background:var(--butter);border:3px solid var(--ink);
+  border-radius:32px 32px 10px 10px;
+}
+.lamp-glow{
+  position:absolute;top:75px;left:28px;width:20px;height:12px;border-radius:50%;
+  background:#ffe08a;box-shadow:0 25px 35px 15px rgba(255,205,100,.18);
+}
+
+.layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(310px,.8fr);
+  gap:30px;
+  align-items:start;
+}
+.potted-plant{
+  position:absolute;left:465px;top:268px;width:112px;height:178px;
+  pointer-events:none;opacity:.24;z-index:0;
+}
+.plant-pot{
+  position:absolute;left:30px;bottom:0;width:58px;height:42px;
+  background:#c8835c;border:4px solid var(--ink);
+  border-radius:8px 8px 18px 18px;
+  box-shadow:inset 0 -7px 0 rgba(68,47,39,.08);
+}
+.plant-pot::before{
+  content:"";position:absolute;left:-8px;right:-8px;top:-7px;height:12px;
+  background:#d9966b;border:4px solid var(--ink);border-radius:7px;
+}
+.leaf-blob{
+  position:absolute;width:44px;height:61px;
+  background:var(--leaf);border:4px solid var(--ink);
+  border-radius:70% 30% 62% 38%;
+  transform-origin:50% 100%;
+}
+.leaf-blob::after{
+  content:"";position:absolute;left:18px;top:6px;width:3px;height:45px;
+  border-radius:99px;background:rgba(67,95,69,.45);transform:rotate(8deg);
+}
+.leaf-blob.l1{left:31px;top:75px;transform:rotate(-34deg)}
+.leaf-blob.l2{left:14px;top:38px;transform:rotate(-19deg) scale(.9)}
+.leaf-blob.l3{left:48px;top:30px;transform:rotate(4deg) scale(.94)}
+.leaf-blob.l4{left:52px;top:77px;transform:rotate(32deg) scale(.92)}
+.leaf-blob.l5{left:34px;top:8px;transform:rotate(-5deg) scale(.78)}
+
+/* 左：聊天/点单场景 */
+.counter-scene{
+  position:relative;
+  min-height:550px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  gap:18px;
+}
+
+.shelf{
+  position:absolute;top:12px;left:0;right:0;height:82px;
+  border-bottom:8px solid var(--wood);
+}
+.shelf::after{
+  content:"";position:absolute;left:-8px;right:-8px;bottom:-15px;height:8px;background:var(--wood-dark);
+  border-radius:99px;box-shadow:0 5px 0 rgba(68,47,39,.12);
+}
+.jar{
+  position:absolute;bottom:8px;width:46px;height:54px;
+  border:3px solid var(--ink);border-radius:14px 14px 20px 20px;background:var(--paper);
+}
+.jar::before{content:"";position:absolute;left:5px;right:5px;top:-10px;height:12px;background:var(--tomato);border:3px solid var(--ink);border-radius:8px}
+.jar.j1{left:28px;transform:rotate(-4deg)}
+.jar.j2{left:90px;height:42px;background:#f8d6d2;transform:rotate(3deg)}
+.jar.j3{right:45px;background:#e7efcf;transform:rotate(2deg)}
+.bread{
+  position:absolute;left:82px;bottom:8px;width:66px;height:42px;
+  background:#f1b968;border:3px solid var(--ink);
+  border-radius:55% 48% 35% 38%;
+  transform:rotate(-2deg);
+  box-shadow:inset 0 -6px 0 rgba(68,47,39,.07),0 4px 0 rgba(68,47,39,.1);
+}
+.bread::before,.bread::after{
+  content:"";position:absolute;top:8px;width:3px;height:17px;
+  border-radius:99px;background:var(--wood-dark);opacity:.55;transform:rotate(28deg);
+}
+.bread::before{left:22px}.bread::after{left:41px}
+
+.mascot-wrap{
+  position:relative;
+  margin-left:12px;
+  width:310px;
+  z-index:2;
+}
+.onigiri{
+  position:relative;
+  width:190px;height:164px;margin:0 auto -12px;
+  filter:drop-shadow(0 10px 0 rgba(68,47,39,.12));
+  animation:breathe 3.4s ease-in-out infinite;
+}
+.onigiri-body{
+  position:absolute;inset:16px 15px 0;
+  background:var(--rice);
+  border:3px solid var(--ink);
+  border-radius:48% 48% 34% 34%/58% 58% 32% 32%;
+  box-shadow:inset 0 -10px 0 rgba(68,47,39,.025);
+}
+.onigiri-body::before{
+  content:"";position:absolute;left:12px;top:18px;width:42px;height:20px;
+  border-radius:50%;background:rgba(255,255,255,.9);transform:rotate(-24deg);
+}
+.nori{
+  position:absolute;left:64px;bottom:0;width:65px;height:68px;
+  background:var(--nori);border:3px solid var(--ink);
+  border-radius:6px 6px 15px 15px;
+}
+.face{
+  position:absolute;left:50%;top:74px;transform:translateX(-50%);
+  width:90px;text-align:center;font-weight:900;font-size:16px;letter-spacing:.22em;
+}
+.cheek{position:absolute;top:94px;width:15px;height:7px;border-radius:50%;background:#ec9991;opacity:.75}
+.cheek.left{left:43px}.cheek.right{right:43px}
+@keyframes breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-5px) scale(1.015)}}
+
+.speech{
+  position:absolute;left:142px;top:-76px;
+  width:245px;padding:14px 18px;
+  background:var(--paper);border:var(--border);
+  border-radius:22px 24px 24px 8px;
+  font-size:13px;line-height:1.7;
+  box-shadow:0 5px 0 rgba(68,47,39,.12);
+}
+.speech::before{content:"";position:absolute;left:-17px;bottom:20px;width:22px;height:22px;background:var(--paper);border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg)}
+.speech b{display:block;font-size:15px;margin-bottom:2px}
+
+.order-paper{
+  position:relative;
+  width:92%;
+  align-self:flex-end;
+  background:var(--paper);
+  border:var(--border);
+  border-radius:18px 22px 16px 20px;
+  padding:18px 20px 16px;
+  transform:rotate(-.6deg);
+  box-shadow:0 7px 0 rgba(68,47,39,.12);
+}
+.order-paper::before{
+  content:"今日点单";position:absolute;top:-12px;left:16px;
+  padding:2px 10px;background:var(--tomato);color:#fff;border:2px solid var(--ink);
+  border-radius:9px;font-size:10px;letter-spacing:.12em;transform:rotate(-2deg)
+}
+.order-paper label{display:block;font-size:11px;color:var(--ink-soft);margin-bottom:6px}
+.order-line{
+  width:100%;border:0;border-bottom:2px dashed #c4a890;background:transparent;
+  padding:8px 4px 10px;outline:none;font-size:15px;color:var(--ink);
+}
+.order-line::placeholder{color:#b09a88}
+.ticket-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.ticket{
+  border:2px solid var(--ink);background:#fff7e8;border-radius:8px;
+  padding:6px 11px;font-size:11px;box-shadow:0 3px 0 rgba(68,47,39,.12);
+  transform:rotate(-1deg);transition:.15s;
+}
+.ticket:nth-child(2n){transform:rotate(1.5deg);background:#f7dfd8}
+.ticket:hover{transform:translateY(-3px) rotate(0)}
+.ticket.on{background:var(--butter)}
+
+/* 右：托盘/饭票/奶茶 */
+.right-stage{display:grid;gap:20px}
+.tray-card{
+  position:relative;
+  background:#f7e7c8;
+  border:var(--border);
+  border-radius:32px 28px 34px 26px;
+  padding:28px 28px 22px;
+  box-shadow:0 8px 0 rgba(68,47,39,.13);
+}
+.tray-card h2{margin:0 0 3px;font-size:25px;letter-spacing:.06em;font-weight:900}
+.tray-sub{font-size:12px;color:var(--ink-soft);margin:0 0 20px}
+.plate{
+  position:relative;width:260px;height:178px;margin:0 auto 4px;
+  background:#fffdf5;border:3px solid var(--ink);
+  border-radius:50%;
+  box-shadow:inset 0 0 0 12px #f4ead7,0 10px 0 rgba(68,47,39,.13),0 22px 28px rgba(68,47,39,.09);
+}
+.rice{
+  position:absolute;left:38px;top:42px;width:108px;height:88px;
+  border-radius:48% 52% 44% 56%;
+  background:
+    radial-gradient(circle at 25% 30%,rgba(255,255,255,.9) 0 3px,transparent 4px),
+    radial-gradient(circle at 58% 66%,rgba(68,47,39,.12) 0 1.5px,transparent 2px),
+    radial-gradient(circle at 77% 35%,rgba(68,47,39,.1) 0 1.5px,transparent 2px),
+    #fff;
+  border:2px solid var(--ink);
+}
+.curry{
+  position:absolute;right:35px;top:45px;width:115px;height:82px;
+  background:linear-gradient(145deg,#f8d47d,var(--butter));
+  border:2px solid var(--ink);border-radius:45% 55% 50% 44%;
+  box-shadow:inset 0 -7px 0 rgba(68,47,39,.06),inset 0 8px 0 rgba(255,255,255,.18);
+}
+.curry::before,.curry::after{content:"";position:absolute;border-radius:50%;background:var(--tomato)}
+.curry::before{width:18px;height:14px;left:18px;top:19px;transform:rotate(12deg)}
+.curry::after{width:13px;height:11px;right:20px;bottom:17px}
+.plate-face{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:12px;font-weight:900;letter-spacing:.3em}
+.steam{position:absolute;top:-20px;right:46px;font-size:18px;color:var(--ink-soft);animation:steam 2.7s ease-in-out infinite}
+@keyframes steam{0%{opacity:0;transform:translateY(8px) scale(.9)}35%{opacity:.7}100%{opacity:0;transform:translateY(-20px) scale(1.08)}}
+
+.meal-ticket{
+  position:relative;background:var(--paper);border:var(--border);
+  border-radius:16px;padding:20px 21px;margin-top:-2px;
+  box-shadow:0 6px 0 rgba(68,47,39,.11);
+  transform:rotate(.8deg);
+}
+.meal-ticket::before{content:"";position:absolute;top:-11px;left:20px;width:58px;height:19px;background:rgba(244,196,95,.7);border-left:2px solid rgba(68,47,39,.15);border-right:2px solid rgba(68,47,39,.15);transform:rotate(-3deg)}
+.meal-ticket small{font-size:10px;color:var(--tomato);letter-spacing:.15em}
+.meal-ticket strong{display:block;font-size:29px;margin:5px 0 7px;letter-spacing:.02em}
+.meal-ticket p{margin:0;font-size:12px;color:var(--ink-soft);line-height:1.65}
+
+.tea-nook{
+  position:relative;background:#f3dfc6;border:var(--border);
+  border-radius:24px 28px 26px 22px;padding:17px 18px;
+  display:grid;grid-template-columns:82px 1fr;gap:15px;align-items:center;
+  box-shadow:0 7px 0 rgba(68,47,39,.11);
+}
+.tea-cup{position:relative;width:72px;height:86px;margin:auto}
+.tea-cup-body{position:absolute;left:8px;right:8px;top:20px;bottom:2px;background:var(--paper);border:3px solid var(--ink);border-radius:10px 10px 25px 25px;overflow:hidden}
+.tea-cup-body::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:#d6a47d;border-top:2px solid var(--ink)}
+.tea-lid{position:absolute;left:3px;right:3px;top:11px;height:15px;background:var(--tomato);border:3px solid var(--ink);border-radius:10px}
+.tea-face{position:absolute;left:50%;top:42px;transform:translateX(-50%);font-weight:900;font-size:11px;letter-spacing:.18em}
+.tea-nook h3{margin:0 0 4px;font-size:16px}
+.tea-nook p{margin:0 0 10px;font-size:11px;color:var(--ink-soft)}
+.tea-spin{border:2px solid var(--ink);background:var(--leaf);padding:6px 13px;border-radius:12px;box-shadow:0 3px 0 var(--ink);font-size:11px}
+.tea-spin:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+
+/* 底部操作台 */
+.action-dock{
+  margin:28px -58px -28px;
+  padding:22px 58px 25px;
+  background:
+    linear-gradient(rgba(255,255,255,.06),rgba(0,0,0,.04)),
+    var(--wood);
+  border-top:4px solid var(--ink);
+  box-shadow:inset 0 7px 0 rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+}
+.dock-note{color:#fff2dc;font-size:11px;letter-spacing:.08em}
+.dock-actions{display:flex;gap:12px;align-items:center}
+.game-btn{
+  border:3px solid var(--ink);font-weight:900;border-radius:18px 20px 16px 22px;
+  padding:13px 24px;background:var(--tomato);color:#fff;
+  box-shadow:0 6px 0 var(--ink);transition:.12s;
+}
+.game-btn.secondary{background:var(--paper);color:var(--ink);box-shadow:0 6px 0 var(--wood-dark)}
+.game-btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
+
+
+/* 设计参数 */
+.recipe{
+  margin-top:30px;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+.recipe-card{
+  background:rgba(255,253,245,.8);
+  border:var(--border);border-radius:22px 28px 20px 24px;
+  padding:17px 20px;box-shadow:0 5px 0 rgba(68,47,39,.1);
+}
+.recipe-card h3{margin:0 0 10px;font-size:14px;letter-spacing:.12em}
+.dots{display:flex;gap:10px}
+.dot{width:34px;height:34px;border:2px solid var(--ink);border-radius:50%;box-shadow:0 3px 0 rgba(68,47,39,.12)}
+.dot.c1{background:var(--cream)}.dot.c2{background:var(--tomato)}.dot.c3{background:var(--butter)}.dot.c4{background:var(--leaf)}.dot.c5{background:var(--wood)}
+.recipe-card p{margin:8px 0 0;font-size:11px;color:var(--ink-soft);line-height:1.75}
+.recipe-card code{font-family:var(--round);background:#f4e5ca;padding:1px 5px;border-radius:5px;color:var(--ink)}
+
+@media(max-width:900px){
+  body{padding:10px}
+  .shop-body{padding:48px 22px 22px}
+  .layout{grid-template-columns:1fr}
+  .counter-scene{min-height:540px}
+  .potted-plant{left:auto;right:8px;top:286px}
+  .action-dock{margin:24px -22px -22px;padding:20px 22px}
+  .sign{min-width:260px}
+  .sign h1{font-size:24px}
+  .speech{left:100px;width:210px}
+  .recipe{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="shop-top">
+    <div class="sign">
+      <h1>放学小食堂</h1>
+      <p>今天吃哪口</p>
+    </div>
+  </header>
+
+  <div class="shop-body">
+    <div class="hanging-lamp"><div class="lamp-shade"></div><div class="lamp-glow"></div></div>
+    <div class="layout">
+      <section class="counter-scene">
+        <div class="potted-plant" aria-hidden="true">
+          <span class="leaf-blob l1"></span>
+          <span class="leaf-blob l2"></span>
+          <span class="leaf-blob l3"></span>
+          <span class="leaf-blob l4"></span>
+          <span class="leaf-blob l5"></span>
+          <span class="plant-pot"></span>
+        </div>
+        <div class="shelf">
+          <span class="jar j1"></span><span class="bread"></span><span class="jar j3"></span>
+        </div>
+
+        <div class="mascot-wrap">
+          <div class="speech"><b>饿了吧？</b>我看看今天给你留了啥。</div>
+          <div class="onigiri">
+            <div class="onigiri-body"></div>
+            <div class="nori"></div>
+            <div class="face">•ᴗ•</div>
+            <div class="cheek left"></div><div class="cheek right"></div>
+          </div>
+        </div>
+
+        <div class="order-paper">
+          <label for="orderText">写在点单纸上</label>
+          <input id="orderText" class="order-line" placeholder="比如：一个人，20块，别辣…" />
+          <div class="ticket-row">
+            <button class="ticket on">一个人</button>
+            <button class="ticket">想热乎</button>
+            <button class="ticket">面/粉</button>
+            <button class="ticket">不限时间</button>
+            <button class="ticket">随便</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right-stage">
+        <article class="tray-card">
+          <h2>今日饭票 No.03</h2>
+          <p class="tray-sub">给你留了一份热的</p>
+          <div class="plate">
+            <div class="rice"></div>
+            <div class="curry"></div>
+            <span class="steam" style="right:45px">♨</span>
+            <span class="steam" style="right:70px;animation-delay:.8s">♨</span>
+            <div class="plate-face">•ᴗ•</div>
+          </div>
+          <div class="meal-ticket">
+            <small>今天吃这个</small>
+            <strong>番茄肥牛烩饭</strong>
+            <p>热乎、酸甜、能吃饱。一个人吃也刚刚好。</p>
+          </div>
+        </article>
+
+        <article class="tea-nook">
+          <div class="tea-cup">
+            <div class="tea-lid"></div>
+            <div class="tea-cup-body"></div>
+            <div class="tea-face">•ᴗ•</div>
+          </div>
+          <div>
+            <h3>饭后喝一口？</h3>
+            <p>奶茶杯里藏着今天的品牌签。</p>
+            <button class="tea-spin" id="teaSpin">转一下杯子</button>
+          </div>
+        </article>
+
+      </aside>
+    </div>
+
+    <footer class="action-dock">
+      <div class="dock-note">今天的点单还没落章</div>
+      <div class="dock-actions">
+        <button class="game-btn secondary" id="swapBtn">换一个嘛</button>
+        <button class="game-btn" id="serveBtn">就这份！</button>
+      </div>
+    </footer>
+  </div>
+</main>
+
+<section class="recipe">
+  <article class="recipe-card">
+    <h3>配色与材质</h3>
+    <div class="dots">
+      <span class="dot c1" title="#FFF3DD"></span>
+      <span class="dot c2" title="#E95E4F"></span>
+      <span class="dot c3" title="#F4C45F"></span>
+      <span class="dot c4" title="#A9C59A"></span>
+      <span class="dot c5" title="#9F6241"></span>
+    </div>
+    <p><code>#FFF3DD</code> 奶油墙 · <code>#E95E4F</code> 番茄布帘 · <code>#F4C45F</code> 饭团黄 · <code>#A9C59A</code> 海苔绿 · <code>#9F6241</code> 木柜台</p>
+  </article>
+  <article class="recipe-card">
+    <h3>形状与动效</h3>
+    <p>卡片和按钮用 18–32px 不对称圆角；2.5–3px 深色描边；底部实色错位阴影。饭团呼吸 3.4s，蒸汽 2.7s，按钮按下下沉 4px，点单纸保持约 1° 倾斜。</p>
+  </article>
+  <article class="recipe-card">
+    <h3>字体与语气</h3>
+    <p>系统圆体。标题像店招，正文像手写点单。只说“吃点啥”“就这份”“换一个嘛”，不说“智能推荐”“为您服务”。</p>
+  </article>
+  <article class="recipe-card">
+    <h3>信息层级</h3>
+    <p>上：店招和屋檐。中：店员先说话，点单纸再说需求。右：饭票给结果。下：木质操作台承接动作。所有区域属于同一间店。</p>
+  </article>
+</section>
+
+<script>
+document.querySelectorAll('.ticket').forEach(ticket=>{
+  ticket.addEventListener('click',()=>ticket.classList.toggle('on'));
+});
+document.getElementById('serveBtn').addEventListener('click',()=>{
+  const btn=document.getElementById('serveBtn');
+  btn.textContent='好嘞，开饭！';
+  btn.style.background='#435f45';
+});
+document.getElementById('swapBtn').addEventListener('click',()=>{
+  const title=document.querySelector('.meal-ticket strong');
+  title.textContent = title.textContent.includes('番茄') ? '鸡腿饭 + 热豆浆' : '番茄肥牛烩饭';
+});
+document.getElementById('teaSpin').addEventListener('click',()=>{
+  const cup=document.querySelector('.tea-cup');
+  cup.style.transform='rotate(8deg)';
+  setTimeout(()=>cup.style.transform='rotate(-4deg)',260);
+  setTimeout(()=>cup.style.transform='',520);
+});
+</script>
+</body>
+</html>

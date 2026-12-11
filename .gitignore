@@ -1,0 +1,13 @@
+data/app.db
+data/app.db-shm
+data/app.db-wal
+data/mobile-access-token.txt
+mobile-qr.png
+.tools/
+.env
+.env.space
+.DS_Store
+node_modules/
+coverage/
+.edge-cdp/
+.edge-headless/
