@@ -1,0 +1,134 @@
+[
+  {
+    "id": "hot-pot",
+    "name": "热锅 / 火锅类",
+    "aliases": ["火锅", "麻辣烫", "砂锅", "涮锅", "热锅"],
+    "traits": ["温暖", "饱腹", "社交", "重口"],
+    "examples": ["火锅", "麻辣烫", "砂锅", "热汤锅"],
+    "costLevel": 2,
+    "commonness": 5,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合想吃热乎、有满足感，或想和朋友坐下来吃一顿的时候。"
+  },
+  {
+    "id": "soup-noodle",
+    "name": "热汤面 / 粉",
+    "aliases": ["汤面", "米线", "米粉", "粉", "面条", "牛肉面"],
+    "traits": ["温暖", "饱腹", "快速", "独食"],
+    "examples": ["牛肉面", "米线", "汤粉", "馄饨面"],
+    "costLevel": 1,
+    "commonness": 5,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合想吃热汤、一个人快速解决一顿的时候。"
+  },
+  {
+    "id": "rice-meal",
+    "name": "米饭 / 简餐类",
+    "aliases": ["米饭", "盖饭", "简餐", "炒饭", "下饭菜"],
+    "traits": ["饱腹", "独食", "快速"],
+    "examples": ["盖饭", "炒饭", "套餐饭", "家常下饭菜"],
+    "costLevel": 1,
+    "commonness": 5,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合想吃得扎实、口味稳妥、不想花时间纠结的时候。"
+  },
+  {
+    "id": "dumplings",
+    "name": "饺子 / 馄饨类",
+    "aliases": ["饺子", "馄饨", "云吞", "锅贴"],
+    "traits": ["温暖", "饱腹", "独食"],
+    "examples": ["水饺", "煎饺", "馄饨", "锅贴"],
+    "costLevel": 1,
+    "commonness": 5,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合想吃热乎、份量适中、选择不复杂的一顿。"
+  },
+  {
+    "id": "light-meal",
+    "name": "轻食 / 沙拉类",
+    "aliases": ["轻食", "沙拉", "减脂", "蔬菜碗", "能量碗"],
+    "traits": ["清爽", "轻盈", "独食"],
+    "examples": ["沙拉", "鸡胸肉碗", "蔬菜卷", "轻食套餐"],
+    "costLevel": 2,
+    "commonness": 4,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合想吃清爽一些、别太油或控制份量的时候。"
+  },
+  {
+    "id": "porridge",
+    "name": "粥 / 暖胃类",
+    "aliases": ["粥", "稀饭", "暖胃", "养胃"],
+    "traits": ["温暖", "清淡", "舒适", "独食"],
+    "examples": ["白粥套餐", "瘦肉粥", "南瓜粥", "小米粥"],
+    "costLevel": 1,
+    "commonness": 4,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合胃口一般、想吃得温和热乎的时候。"
+  },
+  {
+    "id": "burgers-fast-food",
+    "name": "汉堡 / 快餐类",
+    "aliases": ["汉堡", "炸鸡", "薯条", "快餐"],
+    "traits": ["饱腹", "快速", "重口", "独食"],
+    "examples": ["汉堡套餐", "炸鸡", "鸡肉卷", "薯条"],
+    "costLevel": 2,
+    "commonness": 5,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合赶时间、想要口味直接且饱腹感强的时候。"
+  },
+  {
+    "id": "bbq",
+    "name": "烧烤 / 分享类",
+    "aliases": ["烧烤", "烤串", "撸串", "聚餐"],
+    "traits": ["社交", "重口", "温暖", "饱腹"],
+    "examples": ["烤串", "烤肉", "铁板烧", "分享拼盘"],
+    "costLevel": 3,
+    "commonness": 4,
+    "mealPeriods": ["dinner"],
+    "description": "适合想和朋友边吃边聊、愿意多坐一会儿的时候。"
+  },
+  {
+    "id": "cold-noodle",
+    "name": "凉面 / 冷食类",
+    "aliases": ["凉面", "冷面", "凉皮", "冷食"],
+    "traits": ["清爽", "快速", "独食"],
+    "examples": ["鸡丝凉面", "冷面", "凉皮", "凉拌粉"],
+    "costLevel": 1,
+    "commonness": 4,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合天气热、想吃清爽且有主食的时候。"
+  },
+  {
+    "id": "snacks",
+    "name": "小吃 / 加餐类",
+    "aliases": ["小吃", "加餐", "煎饼", "包子", "肉夹馍"],
+    "traits": ["快速", "轻盈", "省钱", "独食"],
+    "examples": ["煎饼", "包子", "肉夹馍", "手抓饼"],
+    "costLevel": 1,
+    "commonness": 5,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合不太饿、预算有限或只想快速垫一口的时候。"
+  },
+  {
+    "id": "rice-noodle-home",
+    "name": "家常面饭类",
+    "aliases": ["家常菜", "家常饭", "炒菜配饭", "番茄炒蛋"],
+    "traits": ["温暖", "舒适", "饱腹", "独食"],
+    "examples": ["番茄炒蛋饭", "青椒肉丝饭", "家常套餐", "炒菜配饭"],
+    "costLevel": 1,
+    "commonness": 5,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合想吃熟悉、稳妥、有家常感的一顿。"
+  },
+  {
+    "id": "healthy-bowl",
+    "name": "健康碗 / 谷物类",
+    "aliases": ["健康碗", "谷物碗", "鸡肉饭", "牛肉饭"],
+    "traits": ["饱腹", "高蛋白", "清爽", "独食"],
+    "examples": ["鸡肉谷物碗", "牛肉饭", "杂粮饭", "蔬菜鸡肉碗"],
+    "costLevel": 2,
+    "commonness": 4,
+    "mealPeriods": ["lunch", "dinner"],
+    "description": "适合想吃有蛋白质、有主食但不要太油腻的时候。"
+  }
+]
