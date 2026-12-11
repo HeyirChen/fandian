@@ -280,7 +280,7 @@ async function renderMobilePage(accessToken, mobilePort) {
 </main></body></html>`;
 }
 
-export function createAppServer({
+export function createRequestHandler({
   db,
   accessToken = process.env.MOBILE_ACCESS_TOKEN || "test-local-access-token",
   mobilePort = Number(process.env.PORT) || 3000,
@@ -288,7 +288,7 @@ export function createAppServer({
   const database = db || createDb({ dbPath: defaultDbPath });
   const accessLimiter = createRateLimiter({ limit: 30, windowMs: 60_000 });
 
-  return createServer(async (req, res) => {
+  return async (req, res) => {
     const url = new URL(req.url || "/", "http://localhost");
     applySecurityHeaders(req, res, url.pathname);
     try {
@@ -347,6 +347,15 @@ export function createAppServer({
         }
         const html = await renderMobilePage(accessToken, mobilePort);
         text(res, 200, html, "text/html; charset=utf-8");
+        return;
+      }
+
+      if (req.method === "GET" && url.pathname === "/api/entry") {
+        res.writeHead(303, {
+          Location: "/",
+          "Cache-Control": "no-store",
+        });
+        res.end();
         return;
       }
 
@@ -720,7 +729,11 @@ export function createAppServer({
       console.error(error);
       json(res, status, { error: error.message || "服务器内部错误" });
     }
-  });
+  };
+}
+
+export function createAppServer(options = {}) {
+  return createServer(createRequestHandler(options));
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

@@ -9,5 +9,7 @@ mobile-qr.png
 .DS_Store
 node_modules/
 coverage/
+dist/
+.vercel/
 .edge-cdp/
 .edge-headless/
